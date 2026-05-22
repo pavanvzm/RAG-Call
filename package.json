@@ -1,0 +1,35 @@
+{
+  "name": "simple-search-engine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "code-rag": "./dist/cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "fast-glob": "^3.3.3",
+    "openai": "^6.38.0",
+    "p-limit": "^7.3.0",
+    "uuid": "^14.0.0",
+    "web-tree-sitter": "^0.26.9"
+  }
+}
